@@ -1,17 +1,17 @@
-# Adaptyv RBX1 Binder Competition — Community Resource
+# Adaptyv RBX1 Binder Competition Resources
 
-Community-curated resources for the [Adaptyv Bio RBX1 binder competition](https://www.adaptyvbio.com/competitions).
-
-**Goal:** Share structural data, binding site analysis, and learnings to help everyone design better binders.
+Curated resources for the [Adaptyv Bio RBX1 binder competition](https://www.adaptyvbio.com/competitions). 
 
 ## Target: RBX1 (ROC1)
 
-| Property | Value |
-|----------|-------|
 | UniProt | [P62877](https://www.uniprot.org/uniprotkb/P62877) |
 | Length | 108 AA |
 | Function | E3 ubiquitin ligase (SCF/CRL complexes) |
 | Structure | RING-H2 domain (40-108) + N-terminal IDR (1-39) |
+
+RBX1 is an integral part of Cullin-mediated E3 ligase complexes.  Orthologues are present in all species that have ubiquitin-mediated proteasomal protein degradation function (basically all eukaryotes, AFAIK).  It's purpose is to bind to Ubiquitin-charge E2 ligases to position ubiquitin in proximity to proteins engaged with the E3 ligase on the other end of the Cullin scaffold.  
+
+RBX1 consists of a RING domain and N-terminal unstructured domain.  The RING domain binds a Ubiqutin-conjugated E2 ligase, while the N-terminal loop has little defined structure, but binds to the C-terminus of Cullin.
 
 ### Sequence
 ```
@@ -34,7 +34,7 @@ MAAAMDVDTPSGTNSGAGKKRFEVKKWNAVALWAWDIVVDNCAICRNHIMDLCIECQANQASATSEECTVAWGVCNHAFH
     └── key-papers.md
 ```
 
-## Key Structures
+## PDB Structures
 
 | PDB | Resolution | Partners | Notes |
 |-----|------------|----------|-------|
@@ -69,24 +69,10 @@ The N-terminal IDR (1-39) is disordered. Consider MD characterization before tar
 
 ## Bivalent Strategy
 
-Given [recent learnings](https://blog.escalante.bio/winning-the-de-novo-portion-of-the-adaptyv-nipah-binder-competition/) from the Nipah competition, consider:
+Given [recent learnings](https://blog.escalante.bio/winning-the-de-novo-portion-of-the-adaptyv-nipah-binder-competition/) from the Nipah virus competition, consider:
 
 1. **Engage multiple epitopes** — RING domain + flexible region
 2. **Larger scaffolds** that can span surfaces
 3. **Let the model choose** — don't over-constrain epitope selection
 
-## Contributing
-
-PRs welcome! Especially:
-- Additional structural analysis
-- MD characterization of flexible regions
-- Binding hotspot validation
-- Literature references
-
-## Disclaimer
-
-This is a community resource for educational purposes. Use at your own discretion for competition entries.
-
----
-
-*Curated by the community. Last updated: 2026-02-01*
+Good luck, all!
