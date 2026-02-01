@@ -1,0 +1,7 @@
+# Key anchor hotspots for binder design
+B33  # W33
+B35  # W35
+B44  # I44
+B46  # R46
+B87  # W87
+B91  # R91
